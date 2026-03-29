@@ -1,0 +1,31 @@
+<div class="profile-wrapper" style="text-align: center; padding: 20px;">
+    <a href="/haladas" style="text-decoration: none; color: black; font-family: sans-serif; font-weight: bold;">
+        <div class="profile-circle">
+            <svg viewBox="0 0 24 24" fill="black" width="50" height="50">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+        </div>
+        <div style="margin-top: 8px;">Profilom</div>
+    </a>
+</div>
+
+<style>
+    .profile-circle {
+        width: 80px;
+        height: 80px;
+        background-color: #FFA500; /* Narancssárga kitöltés */
+        border: 3px solid #000000;  /* Fekete körvonal */
+        border-radius: 50%;         /* Kör alak */
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+
+    .profile-circle:hover {
+        transform: scale(1.1);
+        background-color: #FF8C00; /* Sötétebb narancs hover esetén */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+</style>
